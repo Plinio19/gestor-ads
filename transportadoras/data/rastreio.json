@@ -479,5 +479,17 @@
     "entregue": true,
     "dataEntrega": "2026-11-11",
     "criadoEm": "2026-11-30T12:41:47.489Z"
+  },
+  {
+    "id": "rhrd7vimx39isnl",
+    "notaFiscal": "3363",
+    "transportadora": "OURO NEGRO",
+    "dataEmissao": "2026-11-04",
+    "dataVencimento": "2026-12-04",
+    "dataColeta": "2026-11-09",
+    "previsaoEntrega": "2026-11-11",
+    "entregue": false,
+    "dataEntrega": null,
+    "criadoEm": "2026-11-30T12:46:59.217Z"
   }
 ]
