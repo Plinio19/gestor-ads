@@ -8393,8 +8393,8 @@
     "transRows": [
       {
         "trans": "RODOGARCIA",
-        "valor": "",
-        "cotacao": "",
+        "valor": "202,68",
+        "cotacao": "152510",
         "prazo": ""
       },
       {
@@ -8405,7 +8405,7 @@
       },
       {
         "trans": "PANAMERICANO",
-        "valor": "",
+        "valor": "nao faz",
         "cotacao": "",
         "prazo": ""
       },
