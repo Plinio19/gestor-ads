@@ -6,7 +6,7 @@ import {
 } from 'antd';
 import {
   PlusOutlined, EditOutlined, DeleteOutlined, CheckCircleOutlined,
-  WarningOutlined, FileTextOutlined, PrinterOutlined,
+  WarningOutlined, FileTextOutlined, PrinterOutlined, SearchOutlined,
 } from '@ant-design/icons';
 import dayjs, { type Dayjs } from 'dayjs';
 import type { RastreioNF } from '../../types';
@@ -41,6 +41,7 @@ export default function RastreioPage() {
   const [salvandoEntrega, setSalvandoEntrega] = useState(false);
 
   const [filtro, setFiltro] = useState<'todas' | 'pendentes' | 'entregues'>('todas');
+  const [busca, setBusca] = useState('');
   const [relatorioOpen, setRelatorioOpen] = useState(false);
   const [periodo, setPeriodo] = useState<[Dayjs, Dayjs] | null>(null);
 
@@ -68,8 +69,14 @@ export default function RastreioPage() {
   };
 
   const nfsFiltradas = nfs.filter(nf => {
-    if (filtro === 'pendentes') return !nf.entregue;
-    if (filtro === 'entregues') return nf.entregue;
+    if (filtro === 'pendentes' && nf.entregue) return false;
+    if (filtro === 'entregues' && !nf.entregue) return false;
+    if (busca) {
+      const q = busca.toLowerCase();
+      return nf.notaFiscal.toLowerCase().includes(q)
+        || nf.transportadora.toLowerCase().includes(q)
+        || (nf.obs ?? '').toLowerCase().includes(q);
+    }
     return true;
   }).sort((a, b) => {
     // não entregues + vencidas primeiro
@@ -235,6 +242,14 @@ export default function RastreioPage() {
     <div>
       <div style={{ display: 'flex', alignItems: 'center', marginBottom: 16, gap: 12, flexWrap: 'wrap' }}>
         <Title level={4} style={{ margin: 0 }}>Rastreio de NFs</Title>
+        <Input
+          placeholder="Buscar por NF, transportadora..."
+          prefix={<SearchOutlined />}
+          style={{ width: 260 }}
+          value={busca}
+          onChange={e => setBusca(e.target.value)}
+          allowClear
+        />
         <div style={{ marginLeft: 'auto', display: 'flex', gap: 8 }}>
           <Select
             value={filtro}
