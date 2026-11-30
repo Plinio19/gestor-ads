@@ -396,5 +396,20 @@
       "diaMes": "5",
       "horario": "11:00"
     }
+  },
+  {
+    "id": "ehcqyyfmx322tx4",
+    "titulo": "Salvar NF´s Compras Mensal no Drive",
+    "descricao": "Salvar as NF´s de Compra Mensal no google drive da Halogenn:\nLink: https://drive.google.com/drive/folders/1VZYsoMZtrZsyud8bzH8Aqc_TNUI4436s",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-05",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-11-30T09:18:37.048Z",
+    "recorrencia": {
+      "tipo": "mensal",
+      "diaMes": "5"
+    }
   }
 ]
