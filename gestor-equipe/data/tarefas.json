@@ -380,5 +380,21 @@
     "recorrencia": {
       "tipo": "unica"
     }
+  },
+  {
+    "id": "c7t9je9mx316kem",
+    "titulo": "NF´s Entradas e Saídas Mensais - Senger",
+    "descricao": "Enviar as NF´s de entradas e Saídas mensais para SENGER.",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-05",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-11-30T08:53:31.726Z",
+    "recorrencia": {
+      "tipo": "mensal",
+      "diaMes": "5",
+      "horario": "11:00"
+    }
   }
 ]
