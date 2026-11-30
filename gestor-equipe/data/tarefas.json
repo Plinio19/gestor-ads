@@ -497,5 +497,18 @@
     "recorrencia": {
       "tipo": "unica"
     }
+  },
+  {
+    "id": "82gyj4rmx3fl147",
+    "titulo": "Reagex - Zerar emails 30.11",
+    "descricao": "Zerar os emails ",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-11-30",
+    "prioridade": "normal",
+    "status": "pendente",
+    "criadaEm": "2026-11-30T15:36:41.191Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
