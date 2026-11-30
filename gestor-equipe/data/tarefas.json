@@ -274,22 +274,6 @@
     "concluidaEm": "2026-10-02T13:50:59.465Z"
   },
   {
-    "id": "j97sd4nmwjboin7",
-    "titulo": "Notas para Senger Acessoria",
-    "descricao": "Enviar Notas de Entrada e Saida para Senger",
-    "responsavelId": "m2wbm5dmt92d0z1",
-    "prazo": "2026-12-05",
-    "prioridade": "alta",
-    "status": "pendente",
-    "categoria": "Financeiro",
-    "criadaEm": "2026-11-16T13:52:01.891Z",
-    "recorrencia": {
-      "tipo": "mensal",
-      "diaMes": "5",
-      "horario": "08:30"
-    }
-  },
-  {
     "id": "3c53oc6mwjbu9ar",
     "titulo": "Simples Expresslab",
     "descricao": "Verificar simples nacional e das da Expresslab",
