@@ -482,5 +482,19 @@
     "recorrencia": {
       "tipo": "unica"
     }
+  },
+  {
+    "id": "dpoc8dpmx3fibvh",
+    "titulo": "Empenho 2026NE001963 - Pedido de 70K",
+    "descricao": "Lançar o empenho 2026NE001963 com os novos prazos de entrega",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-11-30",
+    "prioridade": "alta",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-11-30T15:34:35.165Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
