@@ -399,11 +399,12 @@
     "responsavelId": "ljiku0nmwjbo9yt",
     "prazo": "2026-11-23",
     "prioridade": "normal",
-    "status": "pendente",
+    "status": "concluida",
     "criadaEm": "2026-11-17T18:40:11.314Z",
     "recorrencia": {
       "tipo": "unica"
-    }
+    },
+    "concluidaEm": "2026-11-30T17:17:33.562Z"
   },
   {
     "id": "gwm2wzemwl1flvm",
