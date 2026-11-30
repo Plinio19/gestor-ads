@@ -359,5 +359,17 @@
     "entregue": true,
     "dataEntrega": "2026-11-09",
     "criadoEm": "2026-11-30T12:28:37.127Z"
+  },
+  {
+    "id": "x8wpylsmx38yhjh",
+    "notaFiscal": "3344",
+    "transportadora": "OURO NEGRO",
+    "dataEmissao": "2026-10-29",
+    "dataVencimento": "2026-11-30",
+    "dataColeta": "2026-11-03",
+    "previsaoEntrega": "2026-11-06",
+    "entregue": false,
+    "dataEntrega": null,
+    "criadoEm": "2026-11-30T12:31:11.693Z"
   }
 ]
