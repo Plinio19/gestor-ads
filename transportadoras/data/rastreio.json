@@ -395,5 +395,17 @@
     "entregue": true,
     "dataEntrega": "2026-11-17",
     "criadoEm": "2026-11-30T12:34:18.328Z"
+  },
+  {
+    "id": "9y8g7n9mx393o5b",
+    "notaFiscal": "3349",
+    "transportadora": "REC TRANSPORTES E LOGISTICA INTEGRADA LTDA",
+    "dataEmissao": "2026-10-30",
+    "dataVencimento": "2026-11-30",
+    "dataColeta": "2026-11-09",
+    "previsaoEntrega": "2026-11-23",
+    "entregue": false,
+    "dataEntrega": null,
+    "criadoEm": "2026-11-30T12:35:13.535Z"
   }
 ]
