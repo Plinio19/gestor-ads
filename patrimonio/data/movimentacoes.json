@@ -187,5 +187,14 @@
     "origemCat": "Aportes em Empresas",
     "origemAtivo": "Halogenn",
     "valor": 2500
+  },
+  {
+    "id": "dc0q4a1",
+    "data": "2026-11-30",
+    "descricao": "Aporte - Caixa",
+    "tipo": "aporte",
+    "origemCat": "Caixa",
+    "origemAtivo": "Caixa",
+    "valor": 6412.5
   }
 ]
