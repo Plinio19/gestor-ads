@@ -431,5 +431,17 @@
     "entregue": true,
     "dataEntrega": "2026-11-19",
     "criadoEm": "2026-11-30T12:36:54.884Z"
+  },
+  {
+    "id": "28ep873mx397wgm",
+    "notaFiscal": "3352",
+    "transportadora": "GRUPO DAGO",
+    "dataEmissao": "2026-11-03",
+    "dataVencimento": "2026-12-03",
+    "dataColeta": "2026-11-04",
+    "previsaoEntrega": "2026-11-11",
+    "entregue": false,
+    "dataEntrega": null,
+    "criadoEm": "2026-11-30T12:38:30.934Z"
   }
 ]
