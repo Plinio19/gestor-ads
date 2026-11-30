@@ -510,5 +510,19 @@
     "recorrencia": {
       "tipo": "unica"
     }
+  },
+  {
+    "id": "imkihe0mx3fma5d",
+    "titulo": "Halogenn - Levantamento Recebíveis - 30.11 a 06.12",
+    "descricao": "Levantar recebíveis da semana, enviar emails e realocar a data correta com base na data de chegada do material.",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-11-30",
+    "prioridade": "alta",
+    "status": "pendente",
+    "categoria": "Financeiro",
+    "criadaEm": "2026-11-30T15:37:39.553Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
