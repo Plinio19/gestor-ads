@@ -468,5 +468,19 @@
     "recorrencia": {
       "tipo": "unica"
     }
+  },
+  {
+    "id": "x7vfoufmx36fe3l",
+    "titulo": "Agent Financeiro - Claude",
+    "descricao": "Criar um Agent para facilitar e otimizar minha rotina no financeiro. Focar na parte de lançamentos e verificação de conciliação. Lucas pediu até sexta-feira",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-04",
+    "prioridade": "alta",
+    "status": "pendente",
+    "categoria": "Financeiro",
+    "criadaEm": "2026-11-30T11:20:21.537Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
