@@ -526,5 +526,19 @@
     "recorrencia": {
       "tipo": "unica"
     }
+  },
+  {
+    "id": "rqqdvvemx3ipj0j",
+    "titulo": "Senger - Confecção Mapa PF",
+    "descricao": "Senger solicitou relatório do Estoque e NF´s do mês de Novembro. Encaminhar para eles",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-01",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-11-30T17:04:09.859Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
