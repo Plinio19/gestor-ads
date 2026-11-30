@@ -326,14 +326,15 @@
     "responsavelId": "m2wbm5dmt92d0z1",
     "prazo": "2026-12-10",
     "prioridade": "alta",
-    "status": "pendente",
+    "status": "concluida",
     "categoria": "Financeiro",
     "criadaEm": "2026-11-16T13:52:07.355Z",
     "recorrencia": {
       "tipo": "mensal",
       "diaMes": "10",
       "horario": "08:00"
-    }
+    },
+    "concluidaEm": "2026-11-30T17:18:12.322Z"
   },
   {
     "id": "3c53oc6mwjbu9ar",
@@ -461,6 +462,22 @@
     "recorrencia": {
       "tipo": "mensal",
       "diaMes": "5",
+      "horario": "08:00"
+    }
+  },
+  {
+    "id": "vs0wv66mx3j7l2a",
+    "titulo": "Fazer Fechamento",
+    "descricao": "Fazer fechamento mensal da empresa, seguir checklist etc...",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2027-01-10",
+    "prioridade": "alta",
+    "status": "pendente",
+    "categoria": "Financeiro",
+    "criadaEm": "2026-11-30T17:18:12.322Z",
+    "recorrencia": {
+      "tipo": "mensal",
+      "diaMes": "10",
       "horario": "08:00"
     }
   }
