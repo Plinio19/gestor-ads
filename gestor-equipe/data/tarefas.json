@@ -440,5 +440,19 @@
       "tipo": "mensal",
       "diaMes": "5"
     }
+  },
+  {
+    "id": "7h74138mx343zi2",
+    "titulo": "Arrumar Lançamentos Incorretos - 21.10 a 19-11",
+    "descricao": "Arrumar a relação de lançamentos incorretos que o Plinio solicitou.",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-01",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-11-30T10:15:30.170Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
