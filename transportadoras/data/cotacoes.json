@@ -8441,5 +8441,35 @@
       }
     ],
     "id": "mx3bcqt9eo3z3"
+  },
+  {
+    "data": "2026-11-30",
+    "pedido": "3330/3329",
+    "tomador": "REMETENTE",
+    "col": "NÃO",
+    "cnpjR": "49.506.242/0001-40",
+    "cepR": "06739-020",
+    "cnpjD": "00.396.895/0047-08",
+    "cepD": "13208-051",
+    "vnf": "655,68",
+    "pes": "15",
+    "vol": "3",
+    "med": "30 x 21 x 24",
+    "mat": "QUIMICO ONU: 1830 RISCO: 8",
+    "transRows": [
+      {
+        "trans": "RODOGARCIA",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      },
+      {
+        "trans": "MAEX - MARDONIO",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      }
+    ],
+    "id": "mx3iul626nb2f"
   }
 ]
