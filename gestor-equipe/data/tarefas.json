@@ -135,14 +135,15 @@
     "responsavelId": "m2wbm5dmt92d0z1",
     "prazo": "2026-10-05",
     "prioridade": "normal",
-    "status": "pendente",
+    "status": "concluida",
     "categoria": "Administrativo",
     "criadaEm": "2026-09-02T19:00:00.000Z",
     "recorrencia": {
       "tipo": "mensal",
       "diaMes": "5",
       "horario": "08:00"
-    }
+    },
+    "concluidaEm": "2026-11-30T17:17:58.930Z"
   },
   {
     "id": "h8x0bz5mtlviu6r",
@@ -446,5 +447,21 @@
       "tipo": "unica"
     },
     "concluidaEm": "2026-11-30T17:17:39.011Z"
+  },
+  {
+    "id": "w4owhwxmx3j7aqa",
+    "titulo": "Salvas Notas de compra",
+    "descricao": "Salvar as notas de compra do mes",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-11-05",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-11-30T17:17:58.930Z",
+    "recorrencia": {
+      "tipo": "mensal",
+      "diaMes": "5",
+      "horario": "08:00"
+    }
   }
 ]
