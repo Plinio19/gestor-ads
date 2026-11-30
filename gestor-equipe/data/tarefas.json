@@ -411,5 +411,19 @@
       "tipo": "mensal",
       "diaMes": "5"
     }
+  },
+  {
+    "id": "mbnlkn4mx32k9hw",
+    "titulo": "Plagiar Comp Endereço ExpressLab - Senger",
+    "descricao": "Pegar uma conta de NMulti Fibra e alterar com os dados da Expresslab para enviar a Senger",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-01",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-11-30T09:32:10.388Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
