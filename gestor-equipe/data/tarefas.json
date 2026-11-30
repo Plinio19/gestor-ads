@@ -425,5 +425,20 @@
     "recorrencia": {
       "tipo": "unica"
     }
+  },
+  {
+    "id": "g8y8fxomx33kzjr",
+    "titulo": "Finalizar Conciliação do Respectivo Mês - Halogenn",
+    "descricao": "Revisar e finalizar conciliação do mês que passou.",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-05",
+    "prioridade": "alta",
+    "status": "pendente",
+    "categoria": "Financeiro",
+    "criadaEm": "2026-11-30T10:00:43.767Z",
+    "recorrencia": {
+      "tipo": "mensal",
+      "diaMes": "5"
+    }
   }
 ]
