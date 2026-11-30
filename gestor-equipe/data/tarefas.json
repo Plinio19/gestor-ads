@@ -129,6 +129,35 @@
     "concluidaEm": "2026-09-15T14:00:43.587Z"
   },
   {
+    "id": "notascompra2out26",
+    "titulo": "Salvas Notas de compra",
+    "descricao": "Salvar as notas de compra do mes",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-10-05",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-09-02T19:00:00.000Z",
+    "recorrencia": {
+      "tipo": "mensal",
+      "diaMes": "5",
+      "horario": "08:00"
+    }
+  },
+  {
+    "id": "h8x0bz5mtlviu6r",
+    "titulo": "Alterar Canae para anvisa ",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-09-11",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-09-03T18:43:54.579Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
+  },
+  {
     "id": "w3alykymtlw045a",
     "titulo": "MANDAR TUDO DA RIMOLAR (SOLDIERS)",
     "responsavelId": "m2wbm5dmt92d0z1",
@@ -274,6 +303,38 @@
     "concluidaEm": "2026-10-02T13:50:59.465Z"
   },
   {
+    "id": "j97sd4nmwjboin7",
+    "titulo": "Notas para Senger Acessoria",
+    "descricao": "Enviar Notas de Entrada e Saida para Senger",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-05",
+    "prioridade": "alta",
+    "status": "pendente",
+    "categoria": "Financeiro",
+    "criadaEm": "2026-11-16T13:52:01.891Z",
+    "recorrencia": {
+      "tipo": "mensal",
+      "diaMes": "5",
+      "horario": "08:30"
+    }
+  },
+  {
+    "id": "0z6x4uimwjbomuz",
+    "titulo": "Fazer Fechamento",
+    "descricao": "Fazer fechamento mensal da empresa, seguir checklist etc...",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-10",
+    "prioridade": "alta",
+    "status": "pendente",
+    "categoria": "Financeiro",
+    "criadaEm": "2026-11-16T13:52:07.355Z",
+    "recorrencia": {
+      "tipo": "mensal",
+      "diaMes": "10",
+      "horario": "08:00"
+    }
+  },
+  {
     "id": "3c53oc6mwjbu9ar",
     "titulo": "Simples Expresslab",
     "descricao": "Verificar simples nacional e das da Expresslab",
@@ -325,11 +386,12 @@
     "responsavelId": "ljiku0nmwjbo9yt",
     "prazo": "2026-11-23",
     "prioridade": "normal",
-    "status": "pendente",
+    "status": "concluida",
     "criadaEm": "2026-11-17T18:39:58.019Z",
     "recorrencia": {
       "tipo": "unica"
-    }
+    },
+    "concluidaEm": "2026-11-30T17:17:29.739Z"
   },
   {
     "id": "mura9u4mwl1exwy",
@@ -377,166 +439,6 @@
     "prioridade": "normal",
     "status": "pendente",
     "criadaEm": "2026-11-17T18:42:34.985Z",
-    "recorrencia": {
-      "tipo": "unica"
-    }
-  },
-  {
-    "id": "c7t9je9mx316kem",
-    "titulo": "NF´s Entradas e Saídas Mensais - Senger",
-    "descricao": "Enviar as NF´s de entradas e Saídas mensais para SENGER.",
-    "responsavelId": "m2wbm5dmt92d0z1",
-    "prazo": "2026-12-05",
-    "prioridade": "normal",
-    "status": "pendente",
-    "categoria": "Administrativo",
-    "criadaEm": "2026-11-30T08:53:31.726Z",
-    "recorrencia": {
-      "tipo": "mensal",
-      "diaMes": "5",
-      "horario": "11:00"
-    }
-  },
-  {
-    "id": "ehcqyyfmx322tx4",
-    "titulo": "Salvar NF´s Compras Mensal no Drive",
-    "descricao": "Salvar as NF´s de Compra Mensal no google drive da Halogenn:\nLink: https://drive.google.com/drive/folders/1VZYsoMZtrZsyud8bzH8Aqc_TNUI4436s",
-    "responsavelId": "m2wbm5dmt92d0z1",
-    "prazo": "2026-12-05",
-    "prioridade": "normal",
-    "status": "pendente",
-    "categoria": "Administrativo",
-    "criadaEm": "2026-11-30T09:18:37.048Z",
-    "recorrencia": {
-      "tipo": "mensal",
-      "diaMes": "5"
-    }
-  },
-  {
-    "id": "mbnlkn4mx32k9hw",
-    "titulo": "Plagiar Comp Endereço ExpressLab - Senger",
-    "descricao": "Pegar uma conta de NMulti Fibra e alterar com os dados da Expresslab para enviar a Senger",
-    "responsavelId": "m2wbm5dmt92d0z1",
-    "prazo": "2026-12-01",
-    "prioridade": "normal",
-    "status": "pendente",
-    "categoria": "Administrativo",
-    "criadaEm": "2026-11-30T09:32:10.388Z",
-    "recorrencia": {
-      "tipo": "unica"
-    }
-  },
-  {
-    "id": "g8y8fxomx33kzjr",
-    "titulo": "Finalizar Conciliação do Respectivo Mês - Halogenn",
-    "descricao": "Revisar e finalizar conciliação do mês que passou.",
-    "responsavelId": "m2wbm5dmt92d0z1",
-    "prazo": "2026-12-05",
-    "prioridade": "alta",
-    "status": "pendente",
-    "categoria": "Financeiro",
-    "criadaEm": "2026-11-30T10:00:43.767Z",
-    "recorrencia": {
-      "tipo": "mensal",
-      "diaMes": "5"
-    }
-  },
-  {
-    "id": "7h74138mx343zi2",
-    "titulo": "Arrumar Lançamentos Incorretos - 21.10 a 19-11",
-    "descricao": "Arrumar a relação de lançamentos incorretos que o Plinio solicitou.",
-    "responsavelId": "m2wbm5dmt92d0z1",
-    "prazo": "2026-12-01",
-    "prioridade": "normal",
-    "status": "pendente",
-    "categoria": "Administrativo",
-    "criadaEm": "2026-11-30T10:15:30.170Z",
-    "recorrencia": {
-      "tipo": "unica"
-    }
-  },
-  {
-    "id": "dlwszovmx344wci",
-    "titulo": "Ricardo - Levantamento de Presença",
-    "descricao": "Fazer o levantamento de dias em que o Ricardo compareceu.",
-    "responsavelId": "m2wbm5dmt92d0z1",
-    "prazo": "2026-11-30",
-    "prioridade": "normal",
-    "status": "concluida",
-    "categoria": "Administrativo",
-    "criadaEm": "2026-11-30T10:16:12.738Z",
-    "recorrencia": {
-      "tipo": "unica"
-    },
-    "concluidaEm": "2026-11-30T15:34:42.648Z"
-  },
-  {
-    "id": "x7vfoufmx36fe3l",
-    "titulo": "Agent Financeiro - Claude",
-    "descricao": "Criar um Agent para facilitar e otimizar minha rotina no financeiro. Focar na parte de lançamentos e verificação de conciliação. Lucas pediu até sexta-feira",
-    "responsavelId": "m2wbm5dmt92d0z1",
-    "prazo": "2026-12-04",
-    "prioridade": "alta",
-    "status": "pendente",
-    "categoria": "Financeiro",
-    "criadaEm": "2026-11-30T11:20:21.537Z",
-    "recorrencia": {
-      "tipo": "unica"
-    }
-  },
-  {
-    "id": "dpoc8dpmx3fibvh",
-    "titulo": "Empenho 2026NE001963 - Pedido de 70K",
-    "descricao": "Lançar o empenho 2026NE001963 com os novos prazos de entrega",
-    "responsavelId": "m2wbm5dmt92d0z1",
-    "prazo": "2026-11-30",
-    "prioridade": "alta",
-    "status": "concluida",
-    "categoria": "Administrativo",
-    "criadaEm": "2026-11-30T15:34:35.165Z",
-    "concluidaEm": "2026-11-30T16:42:12.986Z",
-    "recorrencia": {
-      "tipo": "unica"
-    }
-  },
-  {
-    "id": "82gyj4rmx3fl147",
-    "titulo": "Reagex - Zerar emails 30.11",
-    "descricao": "Zerar os emails ",
-    "responsavelId": "m2wbm5dmt92d0z1",
-    "prazo": "2026-11-30",
-    "prioridade": "normal",
-    "status": "pendente",
-    "criadaEm": "2026-11-30T15:36:41.191Z",
-    "recorrencia": {
-      "tipo": "unica"
-    }
-  },
-  {
-    "id": "imkihe0mx3fma5d",
-    "titulo": "Halogenn - Levantamento Recebíveis - 30.11 a 06.12",
-    "descricao": "Levantar recebíveis da semana, enviar emails e realocar a data correta com base na data de chegada do material.",
-    "responsavelId": "m2wbm5dmt92d0z1",
-    "prazo": "2026-11-30",
-    "prioridade": "alta",
-    "status": "concluida",
-    "categoria": "Financeiro",
-    "criadaEm": "2026-11-30T15:37:39.553Z",
-    "concluidaEm": "2026-11-30T15:37:46.087Z",
-    "recorrencia": {
-      "tipo": "unica"
-    }
-  },
-  {
-    "id": "rqqdvvemx3ipj0j",
-    "titulo": "Senger - Confecção Mapa PF",
-    "descricao": "Senger solicitou relatório do Estoque e NF´s do mês de Novembro. Encaminhar para eles",
-    "responsavelId": "m2wbm5dmt92d0z1",
-    "prazo": "2026-12-01",
-    "prioridade": "normal",
-    "status": "pendente",
-    "categoria": "Administrativo",
-    "criadaEm": "2026-11-30T17:04:09.859Z",
     "recorrencia": {
       "tipo": "unica"
     }
