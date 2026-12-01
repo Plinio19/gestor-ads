@@ -541,5 +541,21 @@
     "recorrencia": {
       "tipo": "unica"
     }
+  },
+  {
+    "id": "otl00ypmx4mrycx",
+    "titulo": "Docs Contabilidade - Vitor Veloso",
+    "descricao": "Enviar as documentações de fechamento para a contabilidade. XMLs das NF´s , relatório de entrada e saída e trimestralmente extratos das contas bancarias",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-10",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Financeiro",
+    "criadaEm": "2026-12-01T11:45:47.697Z",
+    "recorrencia": {
+      "tipo": "mensal",
+      "diaMes": "10",
+      "horario": "08:30"
+    }
   }
 ]
