@@ -582,9 +582,26 @@
     "responsavelId": "m2wbm5dmt92d0z1",
     "prazo": "2027-01-05",
     "prioridade": "alta",
-    "status": "pendente",
+    "status": "concluida",
     "categoria": "Financeiro",
     "criadaEm": "2026-12-01T19:05:50.203Z",
+    "recorrencia": {
+      "tipo": "mensal",
+      "diaMes": "5",
+      "horario": "08:30"
+    },
+    "concluidaEm": "2026-12-01T19:06:13.464Z"
+  },
+  {
+    "id": "ppvc1c8mx52icm0",
+    "titulo": "NF´s Senger",
+    "descricao": "Enviar NF´s de entrada e saída do respectivo mês para a Senger",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2027-02-05",
+    "prioridade": "alta",
+    "status": "pendente",
+    "categoria": "Financeiro",
+    "criadaEm": "2026-12-01T19:06:13.464Z",
     "recorrencia": {
       "tipo": "mensal",
       "diaMes": "5",
