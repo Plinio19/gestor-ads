@@ -193,23 +193,6 @@
     "concluidaEm": "2026-09-15T14:00:54.531Z"
   },
   {
-    "id": "353gxyjmu2qovur",
-    "titulo": "Notas para Senger Acessoria",
-    "descricao": "Enviar Notas de Entrada e Saida para Senger",
-    "responsavelId": "m2wbm5dmt92d0z1",
-    "prazo": "2026-11-05",
-    "prioridade": "alta",
-    "status": "concluida",
-    "categoria": "Financeiro",
-    "criadaEm": "2026-09-15T14:00:43.587Z",
-    "recorrencia": {
-      "tipo": "mensal",
-      "diaMes": "5",
-      "horario": "08:30"
-    },
-    "concluidaEm": "2026-11-16T13:52:01.891Z"
-  },
-  {
     "id": "lo5xjq9mu2qp1rv",
     "titulo": "Fazer Fechamento",
     "descricao": "Fazer fechamento mensal da empresa, seguir checklist etc...",
