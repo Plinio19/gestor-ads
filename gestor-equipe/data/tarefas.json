@@ -499,5 +499,19 @@
     "recorrencia": {
       "tipo": "unica"
     }
+  },
+  {
+    "id": "8o41pwxmx4lgn56",
+    "titulo": "Conciliação 11.26 ",
+    "descricao": "Fechar a conciliação do mês 11.26",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-05",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Financeiro",
+    "criadaEm": "2026-12-01T11:09:00.330Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
