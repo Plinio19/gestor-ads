@@ -8472,5 +8472,41 @@
       }
     ],
     "id": "mx3iul626nb2f"
+  },
+  {
+    "data": "2026-12-01",
+    "pedido": "3233",
+    "tomador": "REMETENTE",
+    "col": "NÃO",
+    "cnpjR": "49.506.242/0001-40",
+    "cepR": "06739-020",
+    "cnpjD": "46.374.500/0016-70",
+    "cepD": "11045-100",
+    "vnf": "5.400,00",
+    "pes": "200",
+    "vol": "27",
+    "med": "36 X 31 X 25",
+    "mat": "QUIMICO SEM CLASSIFICAÇÃO",
+    "transRows": [
+      {
+        "trans": "RODOGARCIA",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      },
+      {
+        "trans": "ABT LOG",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      },
+      {
+        "trans": "MAEX - MARDONIO",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      }
+    ],
+    "id": "mx51co3hns5kz"
   }
 ]
