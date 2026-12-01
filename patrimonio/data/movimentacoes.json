@@ -205,5 +205,14 @@
     "origemCat": "Caixa",
     "origemAtivo": "Caixa",
     "valor": 10301.61
+  },
+  {
+    "id": "ro4qkr8",
+    "data": "2026-12-01",
+    "descricao": "Resgatae para investimento",
+    "tipo": "resgate",
+    "origemCat": "Aportes em Empresas",
+    "origemAtivo": "N30 Engenharia",
+    "valor": 1400
   }
 ]
