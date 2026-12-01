@@ -590,5 +590,19 @@
       "diaMes": "5",
       "horario": "08:00"
     }
+  },
+  {
+    "id": "b9nefkvmx52s489",
+    "titulo": "Licitações 11.26 - Levantar o realizado mês",
+    "descricao": "Pegar todas as licitações participadas, levantar os dados e deixar fácil em um documento",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-04",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-12-01T19:13:49.161Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
