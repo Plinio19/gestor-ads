@@ -484,5 +484,19 @@
       "diaMes": "5",
       "horario": "08:00"
     }
+  },
+  {
+    "id": "6dn80g0mx4lg0de",
+    "titulo": "Empenho de 70k",
+    "descricao": "Dividir o empenho de 70k em 3 parcelas",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-01",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-12-01T11:08:30.818Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
