@@ -513,5 +513,19 @@
     "recorrencia": {
       "tipo": "unica"
     }
+  },
+  {
+    "id": "vmioxoxmx4liyzi",
+    "titulo": "Senger - Mapa PF",
+    "descricao": "Enviar relatório de estoque atual e NF´s de entradas e saídas do mês de Nov",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-02",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-12-01T11:10:48.990Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
