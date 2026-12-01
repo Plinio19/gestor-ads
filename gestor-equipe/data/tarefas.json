@@ -443,9 +443,10 @@
     "responsavelId": "m2wbm5dmt92d0z1",
     "prazo": "2026-11-05",
     "prioridade": "normal",
-    "status": "pendente",
+    "status": "concluida",
     "categoria": "Administrativo",
     "criadaEm": "2026-11-30T17:17:58.930Z",
+    "concluidaEm": "2026-12-01T11:08:01.862Z",
     "recorrencia": {
       "tipo": "mensal",
       "diaMes": "5",
@@ -465,6 +466,22 @@
     "recorrencia": {
       "tipo": "mensal",
       "diaMes": "10",
+      "horario": "08:00"
+    }
+  },
+  {
+    "id": "pn5xx52mx4lfe12",
+    "titulo": "NF´s Compras Mensais ",
+    "descricao": "Salvar as notas de compra do respectivo mês no Drive",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-05",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-12-01T11:08:01.862Z",
+    "recorrencia": {
+      "tipo": "mensal",
+      "diaMes": "5",
       "horario": "08:00"
     }
   }
