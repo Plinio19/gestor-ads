@@ -557,5 +557,19 @@
       "diaMes": "10",
       "horario": "08:30"
     }
+  },
+  {
+    "id": "66r42hsmx4y2dz7",
+    "titulo": "AF´S Embrapa - Resolver",
+    "descricao": "Resolver com o contato da Embrapa - Lançar as AF´s e pedir prioridade ao Plinio",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-02",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-12-01T17:01:50.275Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
