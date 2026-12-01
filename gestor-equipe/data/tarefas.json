@@ -527,5 +527,19 @@
     "recorrencia": {
       "tipo": "unica"
     }
+  },
+  {
+    "id": "yjthmx1mx4m35ye",
+    "titulo": "Adaptador 3 Monitores",
+    "descricao": "Comprar adaptador para usar 3 telas",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-01",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-12-01T11:26:31.142Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
