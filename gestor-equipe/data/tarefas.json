@@ -477,9 +477,10 @@
     "responsavelId": "m2wbm5dmt92d0z1",
     "prazo": "2026-12-05",
     "prioridade": "normal",
-    "status": "pendente",
+    "status": "concluida",
     "categoria": "Administrativo",
     "criadaEm": "2026-12-01T11:08:01.862Z",
+    "concluidaEm": "2026-12-01T19:08:49.470Z",
     "recorrencia": {
       "tipo": "mensal",
       "diaMes": "5",
@@ -606,6 +607,22 @@
       "tipo": "mensal",
       "diaMes": "5",
       "horario": "08:30"
+    }
+  },
+  {
+    "id": "129yd5umx52lozi",
+    "titulo": "NF´s Compras Mensais - Halogenn",
+    "descricao": "Salvar as notas de compra do respectivo mês no Drive",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2027-01-05",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-12-01T19:08:49.470Z",
+    "recorrencia": {
+      "tipo": "mensal",
+      "diaMes": "5",
+      "horario": "08:00"
     }
   }
 ]
