@@ -404,23 +404,6 @@
     "concluidaEm": "2026-11-30T17:17:39.011Z"
   },
   {
-    "id": "w4owhwxmx3j7aqa",
-    "titulo": "NF´s Compras Mensais ",
-    "descricao": "Salvar as notas de compra do respectivo mês no Drive",
-    "responsavelId": "m2wbm5dmt92d0z1",
-    "prazo": "2026-11-05",
-    "prioridade": "normal",
-    "status": "concluida",
-    "categoria": "Administrativo",
-    "criadaEm": "2026-11-30T17:17:58.930Z",
-    "concluidaEm": "2026-12-01T11:08:01.862Z",
-    "recorrencia": {
-      "tipo": "mensal",
-      "diaMes": "5",
-      "horario": "08:00"
-    }
-  },
-  {
     "id": "vs0wv66mx3j7l2a",
     "titulo": "Fazer Fechamento",
     "descricao": "Fazer fechamento mensal da empresa, seguir checklist etc...",
