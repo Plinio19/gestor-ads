@@ -500,14 +500,15 @@
     "responsavelId": "m2wbm5dmt92d0z1",
     "prazo": "2026-12-10",
     "prioridade": "normal",
-    "status": "pendente",
+    "status": "concluida",
     "categoria": "Administrativo",
     "criadaEm": "2026-12-01T19:03:43.593Z",
     "recorrencia": {
       "tipo": "mensal",
       "diaMes": "10",
       "horario": "09:00"
-    }
+    },
+    "concluidaEm": "2026-12-02T17:28:59.740Z"
   },
   {
     "id": "w29jn2emx52hunv",
@@ -585,6 +586,22 @@
     "concluidaEm": "2026-12-02T17:24:28.979Z",
     "recorrencia": {
       "tipo": "unica"
+    }
+  },
+  {
+    "id": "4i90qilmx6eh5y4",
+    "titulo": "Docs Contabilidade - Vitor Veloso - Expresslab",
+    "descricao": "Enviar as documentações de Fechamento para a contabilidade. XML das NF´s, relatório de entrada e saída e trimestralmente extratos das contas bancarias",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2027-01-10",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-12-02T17:28:59.740Z",
+    "recorrencia": {
+      "tipo": "mensal",
+      "diaMes": "10",
+      "horario": "09:00"
     }
   }
 ]
