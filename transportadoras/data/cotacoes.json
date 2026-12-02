@@ -8490,8 +8490,8 @@
     "transRows": [
       {
         "trans": "RODOGARCIA",
-        "valor": "",
-        "cotacao": "",
+        "valor": "360,73",
+        "cotacao": "153060",
         "prazo": ""
       },
       {
@@ -8502,8 +8502,8 @@
       },
       {
         "trans": "MAEX - MARDONIO",
-        "valor": "",
-        "cotacao": "",
+        "valor": "450,00",
+        "cotacao": "1302484 ",
         "prazo": ""
       }
     ],
