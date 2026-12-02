@@ -441,12 +441,13 @@
     "responsavelId": "m2wbm5dmt92d0z1",
     "prazo": "2026-12-05",
     "prioridade": "normal",
-    "status": "pendente",
+    "status": "concluida",
     "categoria": "Financeiro",
     "criadaEm": "2026-12-01T11:09:00.330Z",
     "recorrencia": {
       "tipo": "unica"
-    }
+    },
+    "concluidaEm": "2026-12-02T17:09:17.660Z"
   },
   {
     "id": "yjthmx1mx4m35ye",
