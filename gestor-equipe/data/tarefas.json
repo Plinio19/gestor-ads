@@ -579,9 +579,10 @@
     "responsavelId": "m2wbm5dmt92d0z1",
     "prazo": "2026-12-01",
     "prioridade": "normal",
-    "status": "pendente",
+    "status": "concluida",
     "categoria": "Financeiro",
     "criadaEm": "2026-12-02T17:24:25.496Z",
+    "concluidaEm": "2026-12-02T17:24:28.979Z",
     "recorrencia": {
       "tipo": "unica"
     }
