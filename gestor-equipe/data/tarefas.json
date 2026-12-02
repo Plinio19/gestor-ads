@@ -571,5 +571,19 @@
     "recorrencia": {
       "tipo": "unica"
     }
+  },
+  {
+    "id": "v0l470pmx6ebac8",
+    "titulo": "Prestação Contas - 20.10-19.11",
+    "descricao": "Finalizar prestação de contas ref a 20.10-19.11 ",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-01",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Financeiro",
+    "criadaEm": "2026-12-02T17:24:25.496Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
