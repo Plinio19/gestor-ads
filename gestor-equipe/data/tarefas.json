@@ -620,5 +620,19 @@
       "diaMes": "10",
       "horario": "08:30"
     }
+  },
+  {
+    "id": "o537dj3mx7ph7tg",
+    "titulo": "Acesso BB - A17 - Halogenn",
+    "descricao": "Conseguir acesso ao BB no meu celular, devido o iphone roxo ter dado problema",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-03",
+    "prioridade": "normal",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-12-03T15:24:44.116Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
