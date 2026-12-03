@@ -634,5 +634,19 @@
     "recorrencia": {
       "tipo": "unica"
     }
+  },
+  {
+    "id": "vshgpknmx7plx04",
+    "titulo": "Declarações Senger - Expresslab",
+    "descricao": "Finalizar todas as declarações Senger e encaminhar pelos correios.",
+    "responsavelId": "m2wbm5dmt92d0z1",
+    "prazo": "2026-12-03",
+    "prioridade": "alta",
+    "status": "pendente",
+    "categoria": "Administrativo",
+    "criadaEm": "2026-12-03T15:28:23.380Z",
+    "recorrencia": {
+      "tipo": "unica"
+    }
   }
 ]
