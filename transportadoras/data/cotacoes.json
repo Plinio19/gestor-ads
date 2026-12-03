@@ -8515,6 +8515,7 @@
     "tomador": "REMETENTE",
     "col": "NÃO",
     "cnpjR": "49.506.242/0001-40",
+    "cepR": "06739-020",
     "cnpjD": "15.126.437/0014-68",
     "cepD": "60430-372",
     "vnf": "6.300,00",
@@ -8537,7 +8538,7 @@
       },
       {
         "trans": "PANAMERICANO",
-        "valor": "",
+        "valor": "nao faz",
         "cotacao": "",
         "prazo": ""
       },
