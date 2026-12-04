@@ -608,8 +608,8 @@
     "dataVencimento": "2026-12-07",
     "dataColeta": "2026-11-09",
     "previsaoEntrega": "2026-11-11",
-    "entregue": false,
-    "dataEntrega": null,
+    "entregue": true,
+    "dataEntrega": "2026-11-11",
     "criadoEm": "2026-12-04T13:05:25.460Z"
   }
 ]
