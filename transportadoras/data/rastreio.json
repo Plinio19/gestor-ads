@@ -671,5 +671,17 @@
     "entregue": true,
     "dataEntrega": "2026-11-26",
     "criadoEm": "2026-12-04T13:12:41.483Z"
+  },
+  {
+    "id": "i0fqzynmx909s5b",
+    "notaFiscal": "3392",
+    "transportadora": "HB TRANSPORTES - TRANSITO BRASIL",
+    "dataEmissao": "2026-11-10",
+    "dataVencimento": "2026-12-10",
+    "dataColeta": "2026-11-19",
+    "previsaoEntrega": "2026-11-26",
+    "entregue": false,
+    "dataEntrega": null,
+    "criadoEm": "2026-12-04T13:14:39.167Z"
   }
 ]
