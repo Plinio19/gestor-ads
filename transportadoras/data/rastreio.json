@@ -683,5 +683,17 @@
     "entregue": true,
     "dataEntrega": "2026-11-26",
     "criadoEm": "2026-12-04T13:14:39.167Z"
+  },
+  {
+    "id": "s9jukexmx90bp1v",
+    "notaFiscal": "3396",
+    "transportadora": "GRUPO DAGO",
+    "dataEmissao": "2026-11-11",
+    "dataVencimento": "2026-12-11",
+    "dataColeta": "2026-11-14",
+    "previsaoEntrega": "2026-12-01",
+    "entregue": false,
+    "dataEntrega": null,
+    "criadoEm": "2026-12-04T13:16:08.467Z"
   }
 ]
