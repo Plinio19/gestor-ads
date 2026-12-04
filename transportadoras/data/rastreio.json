@@ -611,5 +611,17 @@
     "entregue": true,
     "dataEntrega": "2026-11-11",
     "criadoEm": "2026-12-04T13:05:25.460Z"
+  },
+  {
+    "id": "3tnzy90mx8zzheg",
+    "notaFiscal": "3384",
+    "transportadora": "RODOGARCIA",
+    "dataEmissao": "2026-11-06",
+    "dataVencimento": "2026-12-07",
+    "dataColeta": "2026-11-11",
+    "previsaoEntrega": "2026-11-13",
+    "entregue": false,
+    "dataEntrega": null,
+    "criadoEm": "2026-12-04T13:06:38.680Z"
   }
 ]
