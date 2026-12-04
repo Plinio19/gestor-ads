@@ -623,5 +623,17 @@
     "entregue": true,
     "dataEntrega": "2026-11-13",
     "criadoEm": "2026-12-04T13:06:38.680Z"
+  },
+  {
+    "id": "ldkm51nmx9011s1",
+    "notaFiscal": "3376",
+    "transportadora": "OURO NEGRO",
+    "dataEmissao": "2026-11-06",
+    "dataVencimento": "2026-12-08",
+    "dataColeta": "2026-11-09",
+    "previsaoEntrega": "2026-11-11",
+    "entregue": false,
+    "dataEntrega": null,
+    "criadoEm": "2026-12-04T13:07:51.745Z"
   }
 ]
