@@ -647,5 +647,17 @@
     "entregue": true,
     "dataEntrega": "2026-11-13",
     "criadoEm": "2026-12-04T13:09:03.959Z"
+  },
+  {
+    "id": "m06axitmx903org",
+    "notaFiscal": "3388",
+    "transportadora": "OURO NEGRO",
+    "dataEmissao": "2026-11-09",
+    "dataVencimento": "2026-12-09",
+    "dataColeta": "2023-11-11",
+    "previsaoEntrega": "2026-11-13",
+    "entregue": false,
+    "dataEntrega": null,
+    "criadoEm": "2026-12-04T13:09:54.844Z"
   }
 ]
