@@ -707,5 +707,17 @@
     "entregue": false,
     "dataEntrega": null,
     "criadoEm": "2026-12-04T13:23:24.999Z"
+  },
+  {
+    "id": "cmge99dmx90lgo0",
+    "notaFiscal": "3398",
+    "transportadora": "GRUPO DAGO",
+    "dataEmissao": "2026-11-11",
+    "dataVencimento": "2026-12-11",
+    "dataColeta": "2026-11-14",
+    "previsaoEntrega": "2026-12-01",
+    "entregue": false,
+    "dataEntrega": null,
+    "criadoEm": "2026-12-04T13:23:44.160Z"
   }
 ]
