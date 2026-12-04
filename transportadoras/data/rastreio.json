@@ -659,5 +659,17 @@
     "entregue": true,
     "dataEntrega": "2026-11-13",
     "criadoEm": "2026-12-04T13:09:54.844Z"
+  },
+  {
+    "id": "tko6l56mx9079cb",
+    "notaFiscal": "3389",
+    "transportadora": "PANAMERICANO",
+    "dataEmissao": "2026-11-09",
+    "dataVencimento": "2026-12-09",
+    "dataColeta": "2026-11-16",
+    "previsaoEntrega": "2026-11-26",
+    "entregue": false,
+    "dataEntrega": null,
+    "criadoEm": "2026-12-04T13:12:41.483Z"
   }
 ]
