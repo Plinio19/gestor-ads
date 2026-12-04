@@ -731,5 +731,17 @@
     "entregue": false,
     "dataEntrega": null,
     "criadoEm": "2026-12-04T13:24:21.243Z"
+  },
+  {
+    "id": "4w9qbasmx90mml7",
+    "notaFiscal": "3400",
+    "transportadora": "GRUPO DAGO",
+    "dataEmissao": "2026-11-11",
+    "dataVencimento": "2026-12-11",
+    "dataColeta": "2026-11-14",
+    "previsaoEntrega": "2026-12-01",
+    "entregue": false,
+    "dataEntrega": null,
+    "criadoEm": "2026-12-04T13:24:38.491Z"
   }
 ]
