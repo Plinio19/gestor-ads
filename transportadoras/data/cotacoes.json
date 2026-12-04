@@ -8736,5 +8736,35 @@
       }
     ],
     "id": "mx7rj2eoamir2"
+  },
+  {
+    "data": "2026-12-04",
+    "pedido": "3399/3400/3401",
+    "tomador": "REMETENTE",
+    "col": "NÃO",
+    "cnpjR": "49.506.242/0001-40",
+    "cepR": "06739-020",
+    "cnpjD": "33.781.055/0012-98",
+    "cepD": "21040-360",
+    "vnf": "236,00",
+    "pes": "12",
+    "vol": "4",
+    "med": "30 x 21 x 24",
+    "mat": "QUIMICO ONU: 1170 RISCO: 3",
+    "transRows": [
+      {
+        "trans": "RODOGARCIA",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      },
+      {
+        "trans": "ABT LOG",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      }
+    ],
+    "id": "mx8yh5joie2g7"
   }
 ]
