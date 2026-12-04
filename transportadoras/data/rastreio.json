@@ -767,5 +767,17 @@
     "entregue": true,
     "dataEntrega": "2026-12-01",
     "criadoEm": "2026-12-04T13:25:44.958Z"
+  },
+  {
+    "id": "cqkpa6kmx90pjuk",
+    "notaFiscal": "3403",
+    "transportadora": "RODOGARCIA",
+    "dataEmissao": "2026-11-11",
+    "dataVencimento": "2026-12-11",
+    "dataColeta": "2026-11-13",
+    "previsaoEntrega": "2026-11-16",
+    "entregue": false,
+    "dataEntrega": null,
+    "criadoEm": "2026-12-04T13:26:54.908Z"
   }
 ]
