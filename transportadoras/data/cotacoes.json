@@ -8844,5 +8844,35 @@
       }
     ],
     "id": "mx9aoav729sm4"
+  },
+  {
+    "data": "2026-12-07",
+    "pedido": "3328",
+    "tomador": "REMETENTE",
+    "col": "NÃO",
+    "cnpjR": "49.506.242/0001-40",
+    "cepR": "06739-020",
+    "cnpjD": "10.572.048/0002-09",
+    "cepD": "52010-040",
+    "vnf": "13.145,96",
+    "pes": "549",
+    "vol": "92",
+    "med": "30 x 21 x 24",
+    "mat": "QUIMICO ONU: 1170 RISCO: 3",
+    "transRows": [
+      {
+        "trans": "PRIMEIRA DO NORDESTE",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      },
+      {
+        "trans": "GRUPO DAGO",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      }
+    ],
+    "id": "mxdgtzpq71h3o"
   }
 ]
