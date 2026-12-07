@@ -223,5 +223,14 @@
     "origemCat": "Caixa",
     "origemAtivo": "Caixa",
     "valor": 6000
+  },
+  {
+    "id": "bg6kq1m",
+    "data": "2026-12-07",
+    "descricao": "Aporte - Caixa",
+    "tipo": "aporte",
+    "origemCat": "Caixa",
+    "origemAtivo": "Caixa",
+    "valor": 1200
   }
 ]
