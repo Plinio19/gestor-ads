@@ -8862,12 +8862,18 @@
     "transRows": [
       {
         "trans": "PRIMEIRA DO NORDESTE",
-        "valor": "",
-        "cotacao": "",
+        "valor": "1.732,38",
+        "cotacao": "153353",
         "prazo": ""
       },
       {
         "trans": "GRUPO DAGO",
+        "valor": "1.264,43",
+        "cotacao": "152537",
+        "prazo": ""
+      },
+      {
+        "trans": "HB TRANSPORTES - TRANSITO BRASIL",
         "valor": "",
         "cotacao": "",
         "prazo": ""
