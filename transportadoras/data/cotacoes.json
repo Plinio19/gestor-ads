@@ -8994,5 +8994,29 @@
       }
     ],
     "id": "mxeqzk3kpacq3"
+  },
+  {
+    "data": "2026-12-08",
+    "pedido": "1703",
+    "tomador": "REMETENTE",
+    "col": "NÃO",
+    "cnpjR": "61.682.943/0001-36",
+    "cepR": "06739-020",
+    "cnpjD": "00586244069",
+    "cepD": "97501-970",
+    "vnf": "607,53",
+    "pes": "20",
+    "vol": "2",
+    "med": "36x31x25",
+    "mat": "QUIMICO ONU: 1170 RISCO: 3",
+    "transRows": [
+      {
+        "trans": "OURO NEGRO",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      }
+    ],
+    "id": "mxexiq28jeibs"
   }
 ]
