@@ -9072,5 +9072,35 @@
       }
     ],
     "id": "mxgecskph6zzq"
+  },
+  {
+    "data": "2026-12-09",
+    "pedido": "3326",
+    "tomador": "REMETENTE",
+    "col": "NÃO",
+    "cnpjR": "49.506.242/0001-40",
+    "cepR": "06739-020",
+    "cnpjD": "00.394.502/0025-11",
+    "cepD": "29052-036",
+    "vnf": "672,00",
+    "pes": "16",
+    "vol": "3",
+    "med": "36 X 31 X 25",
+    "mat": "QUIMICO ONU: 1334 RISCO: 4.1",
+    "transRows": [
+      {
+        "trans": "REC TRANSPORTES E LOGISTICA INTEGRADA LTDA",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      },
+      {
+        "trans": "PANAMERICANO",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      }
+    ],
+    "id": "mxgexwxj587np"
   }
 ]
