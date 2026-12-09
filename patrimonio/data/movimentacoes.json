@@ -241,5 +241,14 @@
     "origemCat": "Caixa",
     "origemAtivo": "Caixa",
     "valor": 500
+  },
+  {
+    "id": "qpih9ui",
+    "data": "2026-12-09",
+    "descricao": "COMPRA DE PNEU DA MOTO",
+    "tipo": "resgate",
+    "origemCat": "Caixa",
+    "origemAtivo": "Caixa",
+    "valor": 1400
   }
 ]
