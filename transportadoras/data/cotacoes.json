@@ -9018,5 +9018,29 @@
       }
     ],
     "id": "mxexiq28jeibs"
+  },
+  {
+    "data": "2026-12-09",
+    "pedido": "161",
+    "tomador": "REMETENTE",
+    "col": "NÃO",
+    "cnpjR": "69.031.313/0001-03",
+    "cepR": "06739-020",
+    "cnpjD": "39.904.835/0001-01",
+    "cepD": "70910-900",
+    "vnf": "2.434,49",
+    "pes": "40",
+    "vol": "6",
+    "med": "36 X 31 X 25",
+    "mat": "QUIMICO ONU: 1230 RISCO: 3",
+    "transRows": [
+      {
+        "trans": "MAEX - MARDONIO",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      }
+    ],
+    "id": "mxg4h1rsu450k"
   }
 ]
