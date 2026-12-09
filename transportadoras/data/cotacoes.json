@@ -9126,5 +9126,35 @@
       }
     ],
     "id": "mxgezicbppbxf"
+  },
+  {
+    "data": "2026-12-09",
+    "pedido": "3412",
+    "tomador": "REMETENTE",
+    "col": "NÃO",
+    "cnpjR": "49.506.242/0001-40",
+    "cepR": "06739-020",
+    "cnpjD": "56.023.443/0001-52",
+    "cepD": "14040-900",
+    "vnf": "226,50",
+    "pes": "10",
+    "vol": "2",
+    "med": "30 x 21 x 24",
+    "mat": "QUIMICO ONU: 1170 RISCO: 3",
+    "transRows": [
+      {
+        "trans": "RODOGARCIA",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      },
+      {
+        "trans": "EXPRESSO LEOMAR LTDA",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
+      }
+    ],
+    "id": "mxgfmmbjmy4bq"
   }
 ]
