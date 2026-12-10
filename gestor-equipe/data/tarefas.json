@@ -628,12 +628,13 @@
     "responsavelId": "m2wbm5dmt92d0z1",
     "prazo": "2026-12-03",
     "prioridade": "normal",
-    "status": "pendente",
+    "status": "concluida",
     "categoria": "Administrativo",
     "criadaEm": "2026-12-03T15:24:44.116Z",
     "recorrencia": {
       "tipo": "unica"
-    }
+    },
+    "concluidaEm": "2026-12-10T14:06:48.774Z"
   },
   {
     "id": "vshgpknmx7plx04",
