@@ -9150,14 +9150,20 @@
     "transRows": [
       {
         "trans": "RODOGARCIA",
-        "valor": "",
-        "cotacao": "",
+        "valor": "202,33",
+        "cotacao": "154767",
         "prazo": ""
       },
       {
         "trans": "EXPRESSO LEOMAR LTDA",
         "valor": "219,58",
         "cotacao": "3529744",
+        "prazo": ""
+      },
+      {
+        "trans": "MAEX - MARDONIO",
+        "valor": "",
+        "cotacao": "",
         "prazo": ""
       }
     ],
