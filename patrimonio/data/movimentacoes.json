@@ -259,5 +259,14 @@
     "origemCat": "Caixa",
     "origemAtivo": "Caixa",
     "valor": 1300
+  },
+  {
+    "id": "8r451h6",
+    "data": "2026-12-10",
+    "descricao": "Aporte - Caixa",
+    "tipo": "aporte",
+    "origemCat": "Caixa",
+    "origemAtivo": "Caixa",
+    "valor": 1400
   }
 ]
