@@ -9123,6 +9123,12 @@
         "valor": "220,00",
         "cotacao": "1304759 ",
         "prazo": ""
+      },
+      {
+        "trans": "PANAMERICANO",
+        "valor": "",
+        "cotacao": "",
+        "prazo": ""
       }
     ],
     "id": "mxgezicbppbxf"
